@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.local
+
+
+# AI reference code (learning material, not part of SonicCore)
+ai_code/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Frontend & local runtime artifacts
+frontend/node_modules/
+frontend/dist/
+artifacts/
+*.db
+*.sqlite3

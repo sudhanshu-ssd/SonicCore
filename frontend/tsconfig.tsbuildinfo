@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/executionrail.tsx","./src/components/topbar.tsx","./src/components/voicestage.tsx","./src/components/xrayinspector.tsx","./src/hooks/usesonicsession.test.tsx","./src/hooks/usesonicsession.ts","./src/types/runtime.ts"],"version":"5.9.3"}
